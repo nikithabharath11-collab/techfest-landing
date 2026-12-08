@@ -35,3 +35,10 @@ python3 -m http.server 8000   # open http://localhost:8000
 
 ## Credits
 Fonts: Fraunces, Caveat and IBM Plex Mono (Google Fonts, OFL). Every illustration is original hand-written SVG. This is a concept for the CA programme, **not** the official Techfest website.
+
+## Live demo & recording
+
+- Live site: https://nikithabharath11-collab.github.io/techfest-landing/
+- Demo recording: https://drive.google.com/file/d/1C9-JI_pXDXZK1fTLU_cGwSJ4_khrQumu/view
+
+Built by B Nikitha (VIT Vellore), Techfest IIT Bombay College Ambassador.
